@@ -4,7 +4,7 @@ This project is a custom battery and audio board designed for the QRP-Labs QMX+ 
 
 ### 9V compatible Rev. 2 has been released: [Link](https://github.com/laxdronum/QMX-Plus-Battery-and-Audio-Board-Rev.2)
 
-### Next Steps After Assembling or Recieving your Board (Guide): [Link](https://ta7mna.com/blog/next-steps-after-receiving-your-fully-assembled-board-rev-1x)
+### Next Steps After Assembling or Recieving your Board (Guide): [Link](https://ta7mna.com/blogs/next-steps-after-receiving-your-fully-assembled-board-rev-1x)
 
 ### Review by Colin MM0OPX (Video): [This SIMPLE Mod Makes the QMX+ Even Better](https://www.youtube.com/watch?v=ZL12OHniudg)
 
